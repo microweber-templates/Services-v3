@@ -1,6 +1,6 @@
 /* ==========================================================================
    Services template — standalone identity styles (ported from legacy Big/Services)
-   All rules scoped under body.Services. Palette: cyan #1ea3bf, font Jost.
+   All rules scoped under body.Services. Palette: cyan #f4a261, font Jost.
    ========================================================================== */
 
 body.Services {
@@ -31,13 +31,13 @@ body.Services p {
 }
 
 body.Services a {
-    color: #1ea3bf;
+    color: #f4a261;
     text-decoration: none;
     transition: color .2s ease;
 }
 
 body.Services a:hover {
-    color: #178699;
+    color: #e76f51;
 }
 
 body.Services img {
@@ -53,26 +53,26 @@ body.Services .svc-btn {
     line-height: 1.2;
     padding: 13px 28px;
     border-radius: 4px;
-    border: 2px solid #1ea3bf;
-    background: #1ea3bf;
+    border: 2px solid #f4a261;
+    background: #f4a261;
     color: #ffffff;
     cursor: pointer;
     transition: all .2s ease;
 }
 
 body.Services .svc-btn:hover {
-    background: #178699;
-    border-color: #178699;
+    background: #e76f51;
+    border-color: #e76f51;
     color: #ffffff;
 }
 
 body.Services .svc-btn-outline {
     background: transparent;
-    color: #1ea3bf;
+    color: #f4a261;
 }
 
 body.Services .svc-btn-outline:hover {
-    background: #1ea3bf;
+    background: #f4a261;
     color: #ffffff;
 }
 
@@ -102,7 +102,7 @@ body.Services .svc-brand {
 }
 
 body.Services .svc-brand span {
-    color: #1ea3bf;
+    color: #f4a261;
 }
 
 body.Services .svc-nav {
@@ -120,7 +120,7 @@ body.Services .svc-nav a {
 
 body.Services .svc-nav a:hover,
 body.Services .svc-nav a.is-active {
-    color: #1ea3bf;
+    color: #f4a261;
 }
 
 body.Services .svc-header .svc-nav-menu .nav,
@@ -140,7 +140,7 @@ body.Services .svc-header .svc-nav-menu a {
 
 body.Services .svc-header .svc-nav-menu a:hover,
 body.Services .svc-header .svc-nav-menu .active > a {
-    color: #1ea3bf;
+    color: #f4a261;
 }
 
 body.Services .svc-header-cta {
@@ -257,7 +257,7 @@ body.Services .svc-feature {
 }
 
 body.Services .svc-feature-icon {
-    color: #1ea3bf;
+    color: #f4a261;
     margin-bottom: 20px;
     display: inline-flex;
 }
@@ -315,7 +315,7 @@ body.Services .svc-benefit:last-child {
 }
 
 body.Services .svc-benefit-icon {
-    color: #1ea3bf;
+    color: #f4a261;
     flex: 0 0 auto;
 }
 
@@ -371,7 +371,7 @@ body.Services .svc-socials a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    color: #1ea3bf;
+    color: #f4a261;
 }
 
 body.Services .svc-socials svg {
@@ -406,7 +406,7 @@ body.Services .svc-footer-nav a {
 }
 
 body.Services .svc-footer-nav a:hover {
-    color: #1ea3bf;
+    color: #f4a261;
 }
 
 body.Services .svc-footer p {
