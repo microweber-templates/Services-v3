@@ -1,0 +1,26 @@
+{
+    "name": "microweber-template/services",
+    "description": "Services — a standalone business-consulting child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "services",
+        "consulting",
+        "business",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://services.sites.microweber.page/",
+        "target-dir": "Services"
+    },
+    "license": "MIT"
+}

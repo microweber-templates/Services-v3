@@ -1,0 +1,11 @@
+{
+    "name": "Services",
+    "alias": "services",
+    "description": "Services \u2014 a standalone business-consulting child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Services\\Providers\\ServicesTemplateServiceProvider"
+    ],
+    "files": []
+}
