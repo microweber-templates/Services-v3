@@ -17,15 +17,7 @@ description: Home
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{content_meta_title}</title>
-    <meta name="keywords" content="{content_meta_keywords}">
-    <meta name="description" content="{content_meta_description}">
-    <meta property="og:title" content="{content_meta_title}">
-    <meta property="og:type" content="{og_type}">
-    <meta property="og:url" content="{content_url}">
-    <meta property="og:image" content="{content_image}">
-    <meta property="og:description" content="{og_description}">
-    <meta property="og:site_name" content="{og_site_name}">
+    {!! meta_tags_head() !!}
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,7 +36,7 @@ description: Home
                     <module type="logo" />
                 </div>
                 <nav class="svc-nav-menu svc-nav">
-                    <module type="menu" template="svc-top-menu" />
+                    <module type="menu" template="navbar" />
                 </nav>
                 <div class="svc-header-cta">
                     <a class="svc-btn svc-btn-outline" href="#contact">Contacts</a>
